@@ -6,7 +6,7 @@ describe('MikefawcettComApiService', () => {
   beforeEach(() => TestBed.configureTestingModule({}));
 
   it('should be created', () => {
-    const service: MikefawcettComApiService = TestBed.get(MikefawcettComApiService);
+    const service: MikefawcettComApiService = TestBed.inject(MikefawcettComApiService);
     expect(service).toBeTruthy();
   });
 });

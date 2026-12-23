@@ -61,3 +61,6 @@ typings/
 .next
 
 dist
+
+# Angular build cache
+.angular/
