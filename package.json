@@ -5,13 +5,10 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "test": "ng test",
-    "lint": "ng lint",
-    "e2e": "ng e2e"
+    "test": "ng test"
   },
   "private": true,
   "dependencies": {
-    "@angular-devkit/build-angular": "^21.2.34",
     "@angular/common": "^21.2.28",
     "@angular/compiler": "^21.2.28",
     "@angular/core": "^21.2.28",
@@ -26,20 +23,21 @@
     "zone.js": "^0.15.1"
   },
   "devDependencies": {
+    "@angular/build": "^21.2.34",
     "@angular/cli": "~21.2.34",
     "@angular/compiler-cli": "^21.2.28",
     "@angular/language-service": "~21.2.28",
     "@types/jasmine": "~5.1.4",
-    "@types/jasminewd2": "~2.0.3",
-    "@types/node": "~20.12.12",
+    "@types/node": "^22.20.8",
     "jasmine-core": "~5.1.2",
-    "jasmine-spec-reporter": "~7.0.0",
     "karma": "~6.4.1",
     "karma-chrome-launcher": "~3.2.0",
-    "karma-coverage-istanbul-reporter": "~3.0.3",
+    "karma-coverage": "^2.2.1",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "^2.1.0",
-    "protractor": "~7.0.0",
     "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "semver@7.7.4": "7.8.6"
   }
 }
