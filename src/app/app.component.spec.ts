@@ -1,12 +1,16 @@
 import { TestBed, waitForAsync } from '@angular/core/testing';
+import { RouterModule } from '@angular/router';
 import { AppComponent } from './app.component';
+import { NavComponent } from './nav/nav.component';
 
 describe('AppComponent', () => {
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
       declarations: [
-        AppComponent
+        AppComponent,
+        NavComponent
       ],
+      imports: [RouterModule.forRoot([])]
     }).compileComponents();
   }));
 
@@ -22,10 +26,11 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('website');
   });
 
-  it('should render title in a h1 tag', () => {
+  it('should render the nav and a router outlet', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.debugElement.nativeElement;
-    expect(compiled.querySelector('h1').textContent).toContain('Welcome to website!');
+    expect(compiled.querySelector('app-nav header')).toBeTruthy();
+    expect(compiled.querySelector('section router-outlet')).toBeTruthy();
   });
 });
